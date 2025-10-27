@@ -27,7 +27,7 @@ Pod::Spec.new do |spec|
   spec.source = { :http => "https://github.com/trungnguyen1791/QTSLiveness/releases/download/1.3.0/QTSLiveness.zip" }
   spec.vendored_frameworks = 'QTSLiveness/QTSLiveness.xcframework'
   spec.dependency "ObjectMapper", '~> 4.2'
-  spec.dependency "KeychainSwift", '~> 19.0'
+  spec.dependency "KeychainSwift", '24.0.0'
   spec.dependency "CryptoSwift", '~> 1.8.2'
   spec.dependency "SignManager", '~> 1.0.8'
   
