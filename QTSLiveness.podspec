@@ -15,11 +15,12 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "QTSLiveness"
-  spec.version      = "1.3.1"
+  spec.version      = "1.3.2"
   spec.summary      = "A short description of QTSLiveness."
   spec.homepage     = "https://github.com/trungnguyen1791/QTSLiveness"
   spec.author           = { 'My Name' => 'myemail@example.com' }
   spec.license      = "MIT"
+  spec.source       = { :git => "https://github.com/trungnguyen1791/QTSLiveness.git", :branch => "ncb" }
   
   spec.platform = :ios
   spec.ios.deployment_target = "11.0"
