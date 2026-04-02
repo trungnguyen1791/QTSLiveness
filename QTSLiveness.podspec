@@ -15,7 +15,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "QTSLiveness"
-  spec.version      = "1.3.0"
+  spec.version      = "1.3.1"
   spec.summary      = "A short description of QTSLiveness."
   spec.homepage     = "https://github.com/trungnguyen1791/QTSLiveness"
   spec.author           = { 'My Name' => 'myemail@example.com' }
@@ -24,8 +24,9 @@ Pod::Spec.new do |spec|
   spec.platform = :ios
   spec.ios.deployment_target = "11.0"
 
-  spec.source = { :http => "https://github.com/trungnguyen1791/QTSLiveness/releases/download/1.3.0/QTSLiveness.zip" }
-  spec.vendored_frameworks = 'QTSLiveness/QTSLiveness.xcframework'
+  spec.vendored_frameworks = [
+    'Frameworks/QTSLiveness.xcframework'
+  ]
   spec.dependency "ObjectMapper", '~> 4.2'
   spec.dependency "KeychainSwift", '24.0.0'
   spec.dependency "CryptoSwift", '~> 1.8.2'
